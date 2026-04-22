@@ -1,3 +1,5 @@
+# Code
+
 ## index.html
 
 This file is just a simple html file that gives a form that waits for an image to be uploaded. The most important parts of this are the initial form tag and the input tag of the form. The form tag is as follows:
@@ -90,3 +92,12 @@ app.listen(PORT, () => {
 });
 ```
 This code block at the end is just to start the server. 
+
+# Deployment
+
+## package.json and app.yaml
+We make the package.json so that GAE knows what versions our dependencies are as well as give a start script that runs app.js. Then the app.yaml is made so that GAE knows which version of nodejs to use as well as the service we are deploying onto. 
+
+## Uploading to GAE
+First, we make a new project for this app. Then, we search for "Cloud Vision API" and enable it for this project. Then, we run 'gcloud init' in our CLI, select the account, and then select the project that we just created. Now, in the directory of the source files, we run 'gcloud app deploy', select a region, and then upload the files. 
+<img width="100%" alt="App Engine" src="https://github.com/user-attachments/assets/d187c986-5d24-42f3-9fe4-e679f99cd26d" />
